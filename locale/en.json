@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Retry failed turn",
+    "description": "Adds a Retry button beside the This turn failed notice. For failures DSH can continue, it resumes generation directly through the existing continuation path; for other failures it sends a short Continue message so the model keeps going. Drafts, queued messages, and a running turn keep the button disabled."
+  }
+}

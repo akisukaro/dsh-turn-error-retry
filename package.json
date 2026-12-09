@@ -1,0 +1,60 @@
+{
+  "name": "dsh-turn-error-retry",
+  "version": "1.0.0",
+  "description": "Adds a Retry button beside a failed-turn notice in DeepSeek Harness so generation can continue through the same path as the composer's Continue generating action, with a Continue-message fallback for other terminal failures.",
+  "license": "MIT",
+  "author": "akisukaro",
+  "homepage": "https://github.com/akisukaro/dsh-turn-error-retry#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akisukaro/dsh-turn-error-retry.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akisukaro/dsh-turn-error-retry/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "retry",
+    "turn-error",
+    "continue-generation"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}
