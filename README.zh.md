@@ -8,6 +8,19 @@
 
 插件会用相同的标题、失败原因、错误码和错误圆点替换内置的 `turn-error` 聊天行，并额外显示重试控件。除用户主动点击的重试外不会新增模型请求，也不收集数据。禁用插件即可恢复内置行，按钮随之消失。
 
+## 安装
+
+- **DSH 插件市场（Discover）**：添加索引源
+  `https://raw.githubusercontent.com/akisukaro/dsh-turn-error-retry/main/index.json`
+  （或 jsDelivr 镜像
+  `https://cdn.jsdelivr.net/gh/akisukaro/dsh-turn-error-retry@main/index.json`），
+  然后安装 **本轮失败重试**。
+- **本地目录**：打开 **插件**，选择 **添加插件**，选中本仓库目录。
+- **从本仓库安装**：这是一个普通 DSH bundle，选择仓库根目录作为本地插件目录即可。
+
+市场条目从固定 Git 提交通过 pnpm 安装 1.0.0 版本，因此安装方 Host 需要可用的 Git。
+
+
 ## 出现位置
 
 打开一个最新轮次以终态失败结束的会话。“本轮运行失败”行右侧、错误码旁会出现**重试**按钮。

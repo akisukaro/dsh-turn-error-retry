@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Akisukaro DSH plugins",
+    "zh": "Akisukaro 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness published by akisukaro.",
+    "zh": "akisukaro 发布的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-turn-error-retry",
+      "title": {
+        "en": "Retry failed turn",
+        "zh": "本轮失败重试"
+      },
+      "description": {
+        "en": "Adds a Retry button beside the This turn failed notice, using the same continuation path as the composer Continue generating action.",
+        "zh": "在“本轮运行失败”提示旁添加重试按钮，走与输入框“继续生成”相同的续写路径。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8IS0tIFR1cm4tZXJyb3IgcmV0cnkgaWNvbjogdHdvIGNpcmN1bGFyIGFycm93cyBhcm91bmQgb25lIGZhaWxlZCBtYXJrLiAtLT4KICA8cGF0aCBkPSJNOS42IDE1LjZBOS4yIDkuMiAwIDAgMSAyNS40IDEwLjQiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIzLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMC42IDIwLjRBOS4yIDkuMiAwIDAgMSAyNi40IDI1LjYiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIzLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC41NSIvPgogIDxwYXRoIGQ9Ik0yMi45IDcuNCAyNi40IDEwLjkgMjIuOSAxNC40IiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMy40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTMuMSAyOC42IDkuNiAyNS4xIDEzLjEgMjEuNiIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjMuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjU1Ii8+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIxMSIgeTE9IjEwIiB4Mj0iMjciIHkyPSIyNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjODZCOEY1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzUyNjlFMSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+Cjwvc3ZnPgo=",
+      "author": "akisukaro",
+      "homepage": "https://github.com/akisukaro/dsh-turn-error-retry",
+      "repository": {
+        "url": "https://github.com/akisukaro/dsh-turn-error-retry"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "retry",
+          "turn-error"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796831597,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/akisukaro/dsh-turn-error-retry",
+            "commit": "a461910b73d87663752ece67d6a5cd689871a5c0"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}

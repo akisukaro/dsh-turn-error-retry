@@ -8,6 +8,19 @@ Adds a **Retry** button beside DSH's “This turn failed” notice so generation
 
 The plugin replaces the shipped `turn-error` Chat row with the same title, message, error code, and error dot plus the Retry control. It adds no model requests beyond the retry the user explicitly clicks, and collects no data. Disable the plugin to restore the shipped row without the button.
 
+## Install
+
+- **DSH plugin market (Discover):** add the index source
+  `https://raw.githubusercontent.com/akisukaro/dsh-turn-error-retry/main/index.json`
+  (or the jsDelivr mirror
+  `https://cdn.jsdelivr.net/gh/akisukaro/dsh-turn-error-retry@main/index.json`)
+  and install **Retry failed turn** from it.
+- **Local directory:** open **Plugins**, choose **Add plugin**, and select this repository's directory.
+- **From this repository:** the package is a normal DSH bundle; any local-directory install consumes the repository root.
+
+The market entry installs version 1.0.0 from the pinned Git commit through pnpm, so the installing Host needs Git available.
+
+
 ## Where it appears
 
 Open a session whose latest turn ended in a terminal failure. The **Retry** button sits on the right of the “This turn failed” row, next to the failure code.
