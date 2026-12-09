@@ -15,6 +15,12 @@
           "en": "Interface",
           "zh": "界面"
         }
+      },
+      "automation": {
+        "title": {
+          "en": "Automation",
+          "zh": "自动化"
+        }
       }
     },
     "labels": {},
@@ -57,6 +63,50 @@
             "type": "git",
             "url": "https://github.com/akisukaro/dsh-turn-error-retry",
             "commit": "a461910b73d87663752ece67d6a5cd689871a5c0"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-auto-allow-once",
+      "title": {
+        "en": "Auto allow once",
+        "zh": "自动允许一次"
+      },
+      "description": {
+        "en": "Answers every approval prompt in this profile automatically with the one-shot \"allow once\" decision, so sensitive tool actions run without a click. Each grant covers only the current request; disabling the bundle restores the prompts.",
+        "zh": "自动以「允许一次」回答本配置中的所有审批询问，需要审批的工具操作会直接执行，无需再点击同意。授权仅限当前这一次请求；停用该插件后恢复正常的审批弹窗。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkF1dG8gYWxsb3cgb25jZSI+CiAgPHJlY3QgeD0iMyIgeT0iNy41IiB3aWR0aD0iMTkiIGhlaWdodD0iMTMiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyRjlFNkUiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgPHBhdGggZD0iTTggMTRsMy4xIDMuMiA2LjMtNi44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyRjlFNkUiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMjMuNiAxOC40djEwLjdsMi42LTIuNCAyLjEgNC44IDIuMS0uOS0yLTQuNyAzLjUtLjF6IiBmaWxsPSIjMUY3QTU0IiBzdHJva2U9IiMxRjdBNTQiIHN0cm9rZS13aWR0aD0iMC44IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "akisukaro",
+      "homepage": "https://github.com/akisukaro/dsh-auto-allow-once#readme",
+      "repository": {
+        "url": "https://github.com/akisukaro/dsh-auto-allow-once"
+      },
+      "metadata": {
+        "category": "automation",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "approval",
+          "auto-approve",
+          "allow-once"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796833795,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/akisukaro/dsh-auto-allow-once",
+            "commit": "5f2fda6d69a63adffda8cc8bf32c6602c7a331f8"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
